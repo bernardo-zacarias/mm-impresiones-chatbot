@@ -1,0 +1,15 @@
+{
+  "negocio": {
+    "nombre": "mm impresiones",
+    "nombreAsistente": "juan",
+    "email": "",
+    "telefono": "",
+    "sitioWeb": ""
+  },
+  "configuracion": {
+    "respuestasCortas": true,
+    "maxLineasRespuesta": 3,
+    "guardarVentas": true,
+    "pedirConfirmacion": true
+  }
+}
